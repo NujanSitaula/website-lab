@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "description": "NeuroLabs — investigación, experimentos y herramientas en la frontera de la neurociencia."
+  },
+  "nav": {
+    "products": "Productos",
+    "discover": "Descubrir",
+    "bookDemo": "Reservar una demo"
+  },
+  "productsMenu": {
+    "platform": {
+      "label": "Productos",
+      "items": [
+        {
+          "name": "NeuroDocs",
+          "description": "Software de notas clínicas",
+          "href": "https://neurodocs.io",
+          "badge": "Live",
+          "features": [
+            "Notas clínicas estructuradas",
+            "Borrador por voz a texto",
+            "Plantillas SOAP",
+            "Notas rápidas",
+            "Registros seguros",
+            "Exportación compatible EHR"
+          ]
+        },
+        {
+          "name": "NeuroHIMS",
+          "description": "Sistema de información hospitalaria",
+          "features": [
+            "Arquitectura centrada en integración",
+            "Flujos unificados de pacientes",
+            "Controles de acceso por roles",
+            "Paneles clínicos",
+            "Registros listos para auditoría",
+            "Módulos personalizables"
+          ]
+        },
+        {
+          "name": "NeuroTalks",
+          "description": "Citas y colaboración",
+          "features": [
+            "Programación de citas",
+            "Colaboración en equipo",
+            "Mensajería segura",
+            "Sincronización de calendario",
+            "Notas de sesión",
+            "Reservas multi-profesional"
+          ]
+        },
+        {
+          "name": "NeuroFiles",
+          "description": "Gestión documental con IA",
+          "features": [
+            "Redacción de propuestas con IA",
+            "Firmas digitales",
+            "Versionado de documentos",
+            "Búsqueda y etiquetas inteligentes",
+            "Biblioteca de plantillas",
+            "Almacenamiento conforme"
+          ]
+        }
+      ]
+    },
+    "features": {
+      "label": "Funciones destacadas"
+    },
+    "highlight": {
+      "title": "El ecosistema de productos para la atención moderna.",
+      "cta": "Empieza a construir gratis"
+    }
+  },
+  "hero": {
+    "titleBrand": "NeuroLabs",
+    "titleSuffix": "plataforma de investigación",
+    "subtitle": "Explora el cerebro, de forma sencilla",
+    "cta": "Reservar una demo",
+    "discoverCta": "Descubre NeuroLabs"
+  },
+  "tools": {
+    "title": "Dentro del ecosistema",
+    "subtitle": "Software clínico para flujos de atención eficientes",
+    "cards": [
+      {
+        "product": "NeuroDocs",
+        "tabs": [
+          {
+            "title": "Notas clínicas",
+            "description": "Estructura consultas con plantillas SOAP, secciones inteligentes y notas rápidas para clínicos ocupados."
+          },
+          {
+            "title": "Borrador por voz",
+            "description": "Dicta notas sin manos con voz a texto preciso integrado en tu flujo de documentación clínica."
+          },
+          {
+            "title": "Registros seguros",
+            "description": "Protege datos del paciente con acceso por roles, auditoría y exportación compatible con EHR."
+          }
+        ]
+      },
+      {
+        "product": "NeuroHIMS",
+        "tabs": [
+          {
+            "title": "Flujos de pacientes",
+            "description": "Unifica admisiones, rondas, órdenes y altas en un sistema hospitalario para equipos modernos."
+          },
+          {
+            "title": "Paneles clínicos",
+            "description": "Supervisa capacidad, resultados y métricas departamentales con vistas en tiempo real."
+          },
+          {
+            "title": "Integraciones",
+            "description": "Conecta laboratorios, imágenes, facturación y sistemas externos con arquitectura abierta."
+          }
+        ]
+      },
+      {
+        "product": "NeuroTalks",
+        "tabs": [
+          {
+            "title": "Agenda",
+            "description": "Reserva citas entre proveedores con sincronización de calendario, recordatorios y múltiples sedes."
+          },
+          {
+            "title": "Colaboración",
+            "description": "Coordina equipos con líneas de tiempo compartidas, notas de sesión y contexto por visita."
+          },
+          {
+            "title": "Mensajería segura",
+            "description": "Comunícate con colegas y pacientes en un espacio conforme sin salir del flujo de trabajo."
+          }
+        ]
+      },
+      {
+        "product": "NeuroFiles",
+        "tabs": [
+          {
+            "title": "Documentos con IA",
+            "description": "Redacta propuestas, cartas y documentos clínicos con IA basada en tus plantillas."
+          },
+          {
+            "title": "Firmas digitales",
+            "description": "Envía documentos a aprobación y captura firmas con versionado e historial de auditoría."
+          },
+          {
+            "title": "Búsqueda inteligente",
+            "description": "Encuentra cualquier archivo al instante con búsqueda semántica, etiquetas y filtros."
+          }
+        ]
+      }
+    ]
+  },
+  "process": {
+    "label": "Proceso",
+    "title": "Convierte el caos hospitalario en un flujo organizado con IA",
+    "tabs": ["Descubrir", "Organizar", "Asistir"],
+    "cta": "Contáctanos",
+    "trust": "Equipos de atención confían en nosotros",
+    "organizeIllustration": {
+      "startLabel": "Inicio del flujo",
+      "startTitle": "Admisión del paciente",
+      "steps": [
+        "Capturar ingreso desde registro",
+        "Asignar equipo de atención y cama",
+        "Enrutar órdenes a farmacia y laboratorio"
+      ],
+      "decision": "¿Órdenes validadas?",
+      "yesLabel": "Sí",
+      "yesAction": "Admitir",
+      "noLabel": "No",
+      "noAction": "Revisar"
+    },
+    "assistIllustration": {
+      "chatTitle": "Neuro Assist",
+      "chatSubtitle": "Documentación clínica",
+      "liveLabel": "En vivo",
+      "userMessage": "Resume la ronda de hoy para la cama 12.",
+      "composingLabel": "Redactando respuesta…",
+      "draftLabel": "Nota sugerida",
+      "draftLines": [
+        "Signos vitales estables. Continuar antibióticos actuales.",
+        "Laboratorios de seguimiento pedidos para 24 h."
+      ],
+      "approveLabel": "Aprobar",
+      "editLabel": "Editar",
+      "eyebrow": "Asistencia",
+      "panelTitle": "Copiloto clínico",
+      "strip": "Revisado por humanos antes de sincronizar con EHR",
+      "capabilities": [
+        { "label": "Redacción de notas", "value": "Activo" },
+        { "label": "Enrutado de documentos", "value": "Auto" },
+        { "label": "Alertas críticas", "value": "3 detectadas" }
+      ]
+    },
+    "steps": [
+      {
+        "step": "01 — Descubrir",
+        "title": "Entiende el caos hospitalario y los flujos fragmentados",
+        "description": "Mapeamos cómo se mueve el trabajo en tu hospital — entre departamentos, herramientas y traspasos — para que las tareas dispersas y las entregas rotas sean visibles antes de corregirlas.",
+        "visualLabels": ["Revisión de historias", "Traspasos", "Órdenes", "Rondas", "Admisiones", "Alta", "Laboratorio", "Planes de cuidado"]
+      },
+      {
+        "step": "02 — Organizar",
+        "title": "Lleva los flujos a carriles estructurados",
+        "description": "Agrupamos el trabajo repetitivo en carriles claros y trazables en el ecosistema Neuro — ingreso, documentación, operaciones — para que cada equipo sepa qué sigue.",
+        "visualLabels": ["Notas SOAP", "Borrador por voz", "Agenda", "Mensajería segura", "Enrutado de documentos", "Exportación EHR", "Rondas", "Ingreso"]
+      },
+      {
+        "step": "03 — Asistir",
+        "title": "IA que ayuda a clínicos y personal",
+        "description": "La IA redacta notas, enruta documentos y muestra la tarea correcta en el momento adecuado, con humanos en control — menos persecución de tareas, más tiempo con pacientes.",
+        "visualLabels": ["Resumen IA", "Borrador por voz", "Búsqueda inteligente", "Mapeo ICD-10", "Monitoreo en tiempo real", "Alertas críticas", "Plantillas", "Registros seguros"]
+      }
+    ]
+  },
+  "compare": {
+    "label": "Comparar",
+    "title": "Por qué elegir NeuroLabs",
+    "subtitle": "Deja de depender de flujos hospitalarios lentos y manuales. Deja que el ecosistema Neuro automatice el trabajo pesado para que tu equipo se enfoque en la atención al paciente.",
+    "otherTitle": "Otros sistemas",
+    "neuroTitle": "NeuroLabs",
+    "otherItems": [
+      "Delegación manual de tareas",
+      "Herramientas y datos fragmentados",
+      "Errores humanos y retrasos en traspasos",
+      "Escalado costoso con más personal"
+    ],
+    "neuroItems": [
+      "Automatización de flujos de extremo a extremo",
+      "Vista unificada en todo el stack",
+      "Asistencia de IA fiable y siempre activa",
+      "Escala sin aumentar plantilla"
+    ]
+  },
+  "testimonials": {
+    "title": "Guiados por líderes en salud",
+    "subtitle": "Descubre cómo los equipos clínicos y operativos trabajan con NeuroLabs",
+    "prevLabel": "Testimonio anterior",
+    "nextLabel": "Siguiente testimonio",
+    "items": [
+      {
+        "quote": "Automatizamos los flujos que frenaban cada traspaso. Nuestros equipos persiguen menos tareas y pasan más tiempo con los pacientes.",
+        "name": "Marcus Webb",
+        "role": "Administrador hospitalario, Northwell Regional",
+        "statValue": "3.2×",
+        "statLabel": "Traspasos más rápidos",
+        "imageAlt": "Retrato de Marcus Webb",
+        "imageSrc": "/testimonials/healthcare-leader.png"
+      },
+      {
+        "quote": "NeuroLabs nos ayudó a ver con más claridad cómo atender mejor a nuestros pacientes y coordinar la atención entre departamentos.",
+        "name": "Lauren Meyers",
+        "role": "Directora de Operaciones, Metro Health",
+        "statValue": "97%",
+        "statLabel": "Más eficiencia",
+        "imageAlt": "Retrato de Lauren Meyers"
+      },
+      {
+        "quote": "Nuestros clínicos adoptaron NeuroDocs en semanas. Las notas están listas antes de la siguiente visita y la calidad documental por fin refleja la atención que damos.",
+        "name": "Dra. Priya Nair",
+        "role": "Directora médica, Summit Care Group",
+        "statValue": "48%",
+        "statLabel": "Menos tiempo administrativo",
+        "imageAlt": "Retrato de la Dra. Priya Nair"
+      }
+    ]
+  },
+  "footer": {
+    "ctaLabel": "Reservar una demo",
+    "ctaTitle": "No contrates más. Escala con inteligencia.",
+    "ctaDescription": "NeuroLabs ayuda a los hospitales a automatizar flujos complejos, reducir costos operativos y ampliar la atención sin aumentar plantilla.",
+    "primaryCta": "Contáctanos",
+    "secondaryCta": "Sobre nosotros",
+    "primaryCtaPath": "#contact",
+    "secondaryCtaPath": "#why-choose",
+    "pagesLabel": "Páginas",
+    "legalLabel": "Legal",
+    "pages": [
+      { "label": "Inicio", "path": "" },
+      { "label": "Casos de uso", "path": "#tools" },
+      { "label": "Nosotros", "path": "#why-choose" },
+      { "label": "Carreras", "path": "#careers" },
+      { "label": "Contacto", "path": "#contact" }
+    ],
+    "legal": [
+      { "label": "Política de privacidad", "path": "#privacy" },
+      { "label": "Términos y condiciones", "path": "#terms" }
+    ],
+    "copyright": "Neuro Labs Pvt. Ltd. {year}. Todos los derechos reservados",
+    "social": {
+      "facebook": "https://www.facebook.com",
+      "x": "https://x.com",
+      "linkedin": "https://www.linkedin.com"
+    },
+    "socialLabels": {
+      "facebook": "Facebook",
+      "x": "X",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "partners": [
+    "MIT",
+    "Stanford",
+    "NIH",
+    "Allen Institute",
+    "Max Planck",
+    "CERN",
+    "UCLA",
+    "Oxford",
+    "ETH Zürich",
+    "Cambridge",
+    "Janelia",
+    "Salk"
+  ]
+}

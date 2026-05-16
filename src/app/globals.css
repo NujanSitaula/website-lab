@@ -1,8 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #030712;
+  --foreground: #f4f4f5;
+  --page-darkness: 0;
+}
+
+[data-compare-scroll-track] {
+  --page-darkness: 0;
+  color-scheme: light dark;
 }
 
 @theme inline {
@@ -12,15 +18,284 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  scrollbar-gutter: stable;
+}
+
+@layer base {
+  :is(
+    a[href],
+    button:not(:disabled),
+    label[for],
+    select:not(:disabled),
+    summary,
+    [role="button"]:not([aria-disabled="true"]),
+    [role="link"],
+    [role="menuitem"],
+    [role="option"],
+    [role="tab"],
+    [type="button"]:not(:disabled),
+    [type="submit"]:not(:disabled),
+    [type="reset"]:not(:disabled),
+    [type="checkbox"]:not(:disabled),
+    [type="radio"]:not(:disabled)
+  ) {
+    cursor: pointer;
+  }
+
+  :is(button:disabled, [aria-disabled="true"]) {
+    cursor: not-allowed;
+  }
+}
+
+@keyframes feature-fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes workflow-marquee-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-33.333%);
+  }
+}
+
+@keyframes workflow-marquee-up {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+/* Process section: conveyor belts — items stream in from the left */
+@keyframes factory-marquee-from-left {
+  from {
+    transform: translateX(-33.333333%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.factory-marquee-track {
+  animation: factory-marquee-from-left var(--marquee-dur, 38s) linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .factory-marquee-track {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* Process — Assist tab: clinical chat loop */
+@keyframes assist-chat-user-in {
+  0%,
+  8% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  14%,
+  82% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  92%,
+  100% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes assist-chat-typing-wrap {
+  0%,
+  18% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  24%,
+  42% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  48%,
+  100% {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes assist-chat-ai-in {
+  0%,
+  44% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  52%,
+  82% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  92%,
+  100% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes assist-chat-line-1 {
+  0%,
+  50% {
+    opacity: 0;
+  }
+  56%,
+  82% {
+    opacity: 1;
+  }
+  92%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes assist-chat-line-2 {
+  0%,
+  56% {
+    opacity: 0;
+  }
+  62%,
+  82% {
+    opacity: 1;
+  }
+  92%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes assist-chat-actions {
+  0%,
+  60% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  66%,
+  82% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  92%,
+  100% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+@keyframes assist-typing-dot {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes assist-live-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+}
+
+.assist-chat-cycle {
+  --assist-cycle: 7.5s;
+}
+
+.assist-chat-user {
+  animation: assist-chat-user-in var(--assist-cycle) ease-in-out infinite;
+}
+
+.assist-chat-typing {
+  animation: assist-chat-typing-wrap var(--assist-cycle) ease-in-out infinite;
+}
+
+.assist-chat-ai {
+  animation: assist-chat-ai-in var(--assist-cycle) ease-in-out infinite;
+}
+
+.assist-chat-line:nth-child(1) {
+  animation: assist-chat-line-1 var(--assist-cycle) ease-in-out infinite;
+}
+
+.assist-chat-line:nth-child(2) {
+  animation: assist-chat-line-2 var(--assist-cycle) ease-in-out infinite;
+}
+
+.assist-chat-line:nth-child(3) {
+  animation: assist-chat-line-2 var(--assist-cycle) ease-in-out infinite;
+  animation-delay: 0.08s;
+}
+
+.assist-chat-actions {
+  animation: assist-chat-actions var(--assist-cycle) ease-in-out infinite;
+}
+
+.assist-typing-dot {
+  animation: assist-typing-dot 1s ease-in-out infinite;
+}
+
+.assist-typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.assist-typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.assist-live-dot {
+  animation: assist-live-pulse 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .assist-chat-user,
+  .assist-chat-typing,
+  .assist-chat-ai,
+  .assist-chat-line,
+  .assist-chat-actions {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .assist-chat-typing {
+    display: none;
+  }
+
+  .assist-live-dot {
+    animation: none;
+  }
 }

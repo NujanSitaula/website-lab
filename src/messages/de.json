@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "description": "NeuroLabs — Forschung, Experimente und Werkzeuge an der Grenze der Neurowissenschaft."
+  },
+  "nav": {
+    "products": "Produkte",
+    "discover": "Entdecken",
+    "bookDemo": "Demo buchen"
+  },
+  "productsMenu": {
+    "platform": {
+      "label": "Produkte",
+      "items": [
+        {
+          "name": "NeuroDocs",
+          "description": "Software für Kliniknotizen",
+          "href": "https://neurodocs.io",
+          "badge": "Live",
+          "features": [
+            "Strukturierte Kliniknotizen",
+            "Sprache-zu-Text",
+            "SOAP-Vorlagen",
+            "Schnelle Dokumentation",
+            "Sichere Patientenakten",
+            "EHR-fähige Exporte"
+          ]
+        },
+        {
+          "name": "NeuroHIMS",
+          "description": "Krankenhausinformationssystem",
+          "features": [
+            "Integrations-first Architektur",
+            "Einheitliche Patienten-Workflows",
+            "Rollenbasierte Zugriffe",
+            "Klinische Dashboards",
+            "Audit-fähige Aufzeichnungen",
+            "Anpassbare Module"
+          ]
+        },
+        {
+          "name": "NeuroTalks",
+          "description": "Termine & Zusammenarbeit",
+          "features": [
+            "Terminplanung",
+            "Teamzusammenarbeit",
+            "Sichere Nachrichten",
+            "Kalender-Sync",
+            "Sitzungsnotizen",
+            "Multi-Anbieter-Buchung"
+          ]
+        },
+        {
+          "name": "NeuroFiles",
+          "description": "KI-Dokumentenmanagement",
+          "features": [
+            "KI-Angebotserstellung",
+            "Digitale Signaturen",
+            "Dokumentenversionierung",
+            "Intelligente Suche & Tags",
+            "Vorlagenbibliothek",
+            "Compliance-Speicher"
+          ]
+        }
+      ]
+    },
+    "features": {
+      "label": "Funktionen"
+    },
+    "highlight": {
+      "title": "Die Produkt-Ökosystem-Pipeline für moderne Versorgung.",
+      "cta": "Kostenlos starten"
+    }
+  },
+  "hero": {
+    "titleBrand": "NeuroLabs",
+    "titleSuffix": "Forschungsplattform",
+    "subtitle": "Das Gehirn erforschen — ganz einfach",
+    "cta": "Demo buchen",
+    "discoverCta": "NeuroLabs entdecken"
+  },
+  "tools": {
+    "title": "Im Ökosystem",
+    "subtitle": "Klinische Software für effiziente Versorgungsabläufe",
+    "cards": [
+      {
+        "product": "NeuroDocs",
+        "tabs": [
+          {
+            "title": "Klinische Notizen",
+            "description": "Strukturieren Sie Begegnungen mit SOAP-Vorlagen, smarten Abschnitten und schneller Dokumentation."
+          },
+          {
+            "title": "Sprachdiktat",
+            "description": "Diktieren Sie Notizen freihändig mit präziser Sprache-zu-Text-Integration in Ihren Workflow."
+          },
+          {
+            "title": "Sichere Akten",
+            "description": "Schützen Sie Patientendaten mit rollenbasiertem Zugriff, Audit-Trails und EHR-Export."
+          }
+        ]
+      },
+      {
+        "product": "NeuroHIMS",
+        "tabs": [
+          {
+            "title": "Patientenabläufe",
+            "description": "Vereinen Sie Aufnahme, Visite, Anordnungen und Entlassung in einem modernen KIS."
+          },
+          {
+            "title": "Klinische Dashboards",
+            "description": "Überwachen Sie Kapazität, Ergebnisse und Abteilungskennzahlen in Echtzeit."
+          },
+          {
+            "title": "Integrationen",
+            "description": "Verbinden Sie Labor, Bildgebung, Abrechnung und Drittsysteme integrations-first."
+          }
+        ]
+      },
+      {
+        "product": "NeuroTalks",
+        "tabs": [
+          {
+            "title": "Terminplanung",
+            "description": "Buchen Sie Termine mit Kalendersync, Erinnerungen und Multi-Standort-Verfügbarkeit."
+          },
+          {
+            "title": "Zusammenarbeit",
+            "description": "Koordinieren Sie Teams mit gemeinsamen Zeitachsen und Sitzungsnotizen."
+          },
+          {
+            "title": "Sichere Nachrichten",
+            "description": "Kommunizieren Sie konform mit Kollegen und Patienten im Workflow."
+          }
+        ]
+      },
+      {
+        "product": "NeuroFiles",
+        "tabs": [
+          {
+            "title": "KI-Dokumente",
+            "description": "Erstellen Sie Vorschläge und klinische Schreiben mit KI auf Basis Ihrer Vorlagen."
+          },
+          {
+            "title": "Digitale Signaturen",
+            "description": "Leiten Sie Dokumente zur Freigabe mit Versionierung und Audit-Historie."
+          },
+          {
+            "title": "Smarte Suche",
+            "description": "Finden Sie Dateien sofort mit semantischer Suche, Tags und Filtern."
+          }
+        ]
+      }
+    ]
+  },
+  "process": {
+    "label": "Prozess",
+    "title": "Verwandeln Sie Krankenhaus-Chaos in einen organisierten Ablauf mit KI",
+    "tabs": ["Entdecken", "Organisieren", "Unterstützen"],
+    "cta": "Kontakt aufnehmen",
+    "trust": "Vertrauen von Versorgungsteams weltweit",
+    "organizeIllustration": {
+      "startLabel": "Workflow-Start",
+      "startTitle": "Patientenaufnahme",
+      "steps": [
+        "Aufnahme aus der Anmeldung erfassen",
+        "Pflegeteam und Bett zuweisen",
+        "Anordnungen an Apotheke und Labor leiten"
+      ],
+      "decision": "Anordnungen validiert?",
+      "yesLabel": "Ja",
+      "yesAction": "Aufnehmen",
+      "noLabel": "Nein",
+      "noAction": "Prüfen"
+    },
+    "assistIllustration": {
+      "chatTitle": "Neuro Assist",
+      "chatSubtitle": "Klinische Dokumentation",
+      "liveLabel": "Live",
+      "userMessage": "Fasse die heutige Visite für Bett 12 zusammen.",
+      "composingLabel": "Antwort wird erstellt…",
+      "draftLabel": "Vorgeschlagene Notiz",
+      "draftLines": [
+        "Stabile Vitalwerte. Aktuelle Antibiotika fortsetzen.",
+        "Nachverlaufs-Labore für 24 h angeordnet."
+      ],
+      "approveLabel": "Freigeben",
+      "editLabel": "Bearbeiten",
+      "eyebrow": "Unterstützung",
+      "panelTitle": "Klinischer Copilot",
+      "strip": "Menschlich geprüft vor EHR-Sync",
+      "capabilities": [
+        { "label": "Notizen erstellen", "value": "Aktiv" },
+        { "label": "Dokumentenrouting", "value": "Auto" },
+        { "label": "Kritische Alerts", "value": "3 erkannt" }
+      ]
+    },
+    "steps": [
+      {
+        "step": "01 — Entdecken",
+        "title": "Krankenhaus-Chaos und fragmentierte Abläufe verstehen",
+        "description": "Wir erfassen, wie Arbeit wirklich durch Ihr Krankenhaus fließt — Abteilungen, Tools und Übergaben — damit verstreute Aufgaben sichtbar werden, bevor Sie sie beheben.",
+        "visualLabels": ["Aktenprüfung", "Übergaben", "Anordnungen", "Visite", "Aufnahme", "Entlassung", "Labor", "Pflegepläne"]
+      },
+      {
+        "step": "02 — Organisieren",
+        "title": "Workflows in strukturierte Bahnen bringen",
+        "description": "Wir bündeln repetitive Arbeit in klare, nachverfolgbare Bahnen im Neuro-Ökosystem — Aufnahme, Dokumentation, Betrieb — damit jedes Team weiß, was als Nächstes kommt.",
+        "visualLabels": ["SOAP-Notizen", "Sprachdiktat", "Terminplanung", "Sichere Nachrichten", "Dokumentenrouting", "EHR-Export", "Visite", "Aufnahme"]
+      },
+      {
+        "step": "03 — Unterstützen",
+        "title": "KI, die Kliniker und Teams entlastet",
+        "description": "KI erstellt Entwürfe, leitet Dokumente und zeigt die richtige Aufgabe zur richtigen Zeit — Menschen behalten die Kontrolle, mehr Zeit für Patienten.",
+        "visualLabels": ["KI-Zusammenfassung", "Sprachdiktat", "Smarte Suche", "ICD-10-Mapping", "Echtzeit-Monitoring", "Kritische Alerts", "Vorlagen", "Sichere Akten"]
+      }
+    ]
+  },
+  "compare": {
+    "label": "Vergleich",
+    "title": "Warum NeuroLabs",
+    "subtitle": "Schluss mit langsamen, manuellen Krankenhaus-Workflows. Das Neuro-Ökosystem übernimmt die schwere Arbeit — Ihr Team konzentriert sich auf die Patientenversorgung.",
+    "otherTitle": "Andere Systeme",
+    "neuroTitle": "NeuroLabs",
+    "otherItems": [
+      "Manuelle Aufgabenverteilung",
+      "Fragmentierte Tools und Daten",
+      "Menschliche Fehler und Übergabe-Verzögerungen",
+      "Teure Skalierung mit Personal"
+    ],
+    "neuroItems": [
+      "End-to-End-Workflow-Automatisierung",
+      "Einheitlicher Blick auf den gesamten Stack",
+      "Zuverlässige, dauerhafte KI-Unterstützung",
+      "Skaliert ohne zusätzliche Köpfe"
+    ]
+  },
+  "testimonials": {
+    "title": "Geführt von Gesundheitsführungskräften",
+    "subtitle": "Erfahren Sie, wie klinische und operative Teams mit NeuroLabs arbeiten",
+    "prevLabel": "Vorheriges Testimonial",
+    "nextLabel": "Nächstes Testimonial",
+    "items": [
+      {
+        "quote": "Wir haben die Workflows automatisiert, die jede Übergabe verlangsamten. Unsere Teams verbringen weniger Zeit mit Nachfassen und mehr Zeit mit Patienten.",
+        "name": "Marcus Webb",
+        "role": "Krankenhausadministrator, Northwell Regional",
+        "statValue": "3.2×",
+        "statLabel": "Schnellere Übergaben",
+        "imageAlt": "Porträt von Marcus Webb",
+        "imageSrc": "/testimonials/healthcare-leader.png"
+      },
+      {
+        "quote": "NeuroLabs hat es uns leichter gemacht zu erkennen, wie wir Patienten besser versorgen und die Versorgung über Abteilungen hinweg koordinieren.",
+        "name": "Lauren Meyers",
+        "role": "Chief Operations Officer, Metro Health",
+        "statValue": "97%",
+        "statLabel": "Mehr Effizienz",
+        "imageAlt": "Porträt von Lauren Meyers"
+      },
+      {
+        "quote": "Unsere Kliniker haben NeuroDocs in Wochen übernommen. Notizen sind vor dem nächsten Termin fertig, und die Dokumentationsqualität entspricht endlich unserer Versorgung.",
+        "name": "Dr. Priya Nair",
+        "role": "Medizinische Leitung, Summit Care Group",
+        "statValue": "48%",
+        "statLabel": "Weniger Admin-Zeit",
+        "imageAlt": "Porträt von Dr. Priya Nair"
+      }
+    ]
+  },
+  "footer": {
+    "ctaLabel": "Demo buchen",
+    "ctaTitle": "Nicht mehr Personal. Intelligenter skalieren.",
+    "ctaDescription": "NeuroLabs hilft Krankenhäusern, komplexe Workflows zu automatisieren, Kosten zu senken und die Versorgung zu skalieren — ohne mehr Personal.",
+    "primaryCta": "Kontakt aufnehmen",
+    "secondaryCta": "Über uns",
+    "primaryCtaPath": "#contact",
+    "secondaryCtaPath": "#why-choose",
+    "pagesLabel": "Seiten",
+    "legalLabel": "Rechtliches",
+    "pages": [
+      { "label": "Startseite", "path": "" },
+      { "label": "Anwendungsfälle", "path": "#tools" },
+      { "label": "Über uns", "path": "#why-choose" },
+      { "label": "Karriere", "path": "#careers" },
+      { "label": "Kontakt", "path": "#contact" }
+    ],
+    "legal": [
+      { "label": "Datenschutz", "path": "#privacy" },
+      { "label": "AGB", "path": "#terms" }
+    ],
+    "copyright": "Neuro Labs Pvt. Ltd. {year}. Alle Rechte vorbehalten",
+    "social": {
+      "facebook": "https://www.facebook.com",
+      "x": "https://x.com",
+      "linkedin": "https://www.linkedin.com"
+    },
+    "socialLabels": {
+      "facebook": "Facebook",
+      "x": "X",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "partners": [
+    "MIT",
+    "Stanford",
+    "NIH",
+    "Allen Institute",
+    "Max Planck",
+    "CERN",
+    "UCLA",
+    "Oxford",
+    "ETH Zürich",
+    "Cambridge",
+    "Janelia",
+    "Salk"
+  ]
+}

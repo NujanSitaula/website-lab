@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "description": "NeuroLabs — 神経科学の最前線における研究、実験、ツール。"
+  },
+  "nav": {
+    "products": "製品",
+    "discover": "探索",
+    "bookDemo": "デモを予約"
+  },
+  "productsMenu": {
+    "platform": {
+      "label": "製品",
+      "items": [
+        {
+          "name": "NeuroDocs",
+          "description": "臨床ノートソフトウェア",
+          "href": "https://neurodocs.io",
+          "badge": "Live",
+          "features": [
+            "構造化臨床ノート",
+            "音声入力ドラフト",
+            "SOAPテンプレート",
+            "迅速な記録作成",
+            "安全な患者記録",
+            "EHR連携エクスポート"
+          ]
+        },
+        {
+          "name": "NeuroHIMS",
+          "description": "病院情報システム",
+          "features": [
+            "統合ファースト設計",
+            "統合患者ワークフロー",
+            "ロールベースアクセス",
+            "臨床ダッシュボード",
+            "監査対応記録",
+            "カスタマイズ可能モジュール"
+          ]
+        },
+        {
+          "name": "NeuroTalks",
+          "description": "予約とコラボレーション",
+          "features": [
+            "予約スケジューリング",
+            "チームコラボレーション",
+            "セキュアメッセージ",
+            "カレンダー同期",
+            "セッションノート",
+            "複数提供者の予約"
+          ]
+        },
+        {
+          "name": "NeuroFiles",
+          "description": "AI文書管理",
+          "features": [
+            "AI提案書作成",
+            "デジタル署名",
+            "文書バージョン管理",
+            "スマート検索とタグ",
+            "テンプレートライブラリ",
+            "コンプライアンス対応ストレージ"
+          ]
+        }
+      ]
+    },
+    "features": {
+      "label": "注目機能"
+    },
+    "highlight": {
+      "title": "現代医療のためのプロダクトエコシステム。",
+      "cta": "無料で始める"
+    }
+  },
+  "hero": {
+    "titleBrand": "NeuroLabs",
+    "titleSuffix": "研究プラットフォーム",
+    "subtitle": "脳を探求する、シンプルな方法",
+    "cta": "デモを予約",
+    "discoverCta": "NeuroLabsを知る"
+  },
+  "tools": {
+    "title": "エコシステムの中へ",
+    "subtitle": "効率的なケアワークフローのための臨床ソフトウェア",
+    "cards": [
+      {
+        "product": "NeuroDocs",
+        "tabs": [
+          {
+            "title": "臨床ノート",
+            "description": "SOAPテンプレートとスマートセクションで、忙しい臨床医向けに迅速な記録を実現します。"
+          },
+          {
+            "title": "音声入力",
+            "description": "高精度の音声認識で、ハンズフリーにノートを作成しワークフローに直接反映します。"
+          },
+          {
+            "title": "安全な記録",
+            "description": "ロールベースアクセス、監査証跡、EHR対応エクスポートで患者データを保護します。"
+          }
+        ]
+      },
+      {
+        "product": "NeuroHIMS",
+        "tabs": [
+          {
+            "title": "患者ワークフロー",
+            "description": "入院、回診、オーダー、退院を現代のチーム向け病院情報システムで統合します。"
+          },
+          {
+            "title": "臨床ダッシュボード",
+            "description": "キャパシティ、成果、部門指標をリアルタイムで可視化します。"
+          },
+          {
+            "title": "連携",
+            "description": "検査、画像、請求、外部システムを統合ファーストのアーキテクチャで接続します。"
+          }
+        ]
+      },
+      {
+        "product": "NeuroTalks",
+        "tabs": [
+          {
+            "title": "予約",
+            "description": "カレンダー同期、リマインダー、複数拠点の空き状況で予約を管理します。"
+          },
+          {
+            "title": "コラボレーション",
+            "description": "共有タイムラインとセッションノートでケアチームを連携します。"
+          },
+          {
+            "title": "セキュアメッセージ",
+            "description": "コンプライアントな環境で同僚・患者と連絡し、ワークフローを中断しません。"
+          }
+        ]
+      },
+      {
+        "product": "NeuroFiles",
+        "tabs": [
+          {
+            "title": "AI文書",
+            "description": "テンプレートに基づき、提案書や臨床文書をAIで作成します。"
+          },
+          {
+            "title": "電子署名",
+            "description": "承認ルートと版管理、完全な監査履歴で署名を取得します。"
+          },
+          {
+            "title": "スマート検索",
+            "description": "意味検索、タグ、フィルターでライブラリ全体から即座に発見します。"
+          }
+        ]
+      }
+    ]
+  },
+  "process": {
+    "label": "プロセス",
+    "title": "病院の混沌を、AIで整理されたひとつのフローへ",
+    "tabs": ["発見", "整理", "支援"],
+    "cta": "お問い合わせ",
+    "trust": "世界中のケアチームに信頼されています",
+    "organizeIllustration": {
+      "startLabel": "ワークフロー開始",
+      "startTitle": "患者入院",
+      "steps": [
+        "受付から入院情報を取得",
+        "ケアチームとベッドを割り当て",
+        "オーダーを薬局・検査室へルーティング"
+      ],
+      "decision": "オーダーは検証済み？",
+      "yesLabel": "はい",
+      "yesAction": "入院",
+      "noLabel": "いいえ",
+      "noAction": "確認"
+    },
+    "assistIllustration": {
+      "chatTitle": "Neuro Assist",
+      "chatSubtitle": "臨床ドキュメント",
+      "liveLabel": "ライブ",
+      "userMessage": "ベッド12の本日の回診を要約してください。",
+      "composingLabel": "回答を作成中…",
+      "draftLabel": "提案ノート",
+      "draftLines": [
+        "バイタル安定。現在の抗菌薬を継続。",
+        "24時間以内のフォローアップ検査をオーダー。"
+      ],
+      "approveLabel": "承認",
+      "editLabel": "編集",
+      "eyebrow": "支援",
+      "panelTitle": "臨床コパイロット",
+      "strip": "EHR同期前に人が確認",
+      "capabilities": [
+        { "label": "ノート起草", "value": "稼働中" },
+        { "label": "文書ルーティング", "value": "自動" },
+        { "label": "重要アラート", "value": "3件表示" }
+      ]
+    },
+    "steps": [
+      {
+        "step": "01 — 発見",
+        "title": "病院の混沌と断片化されたワークフローを理解する",
+        "description": "部門・ツール・引き継ぎを横断して、病院内で仕事がどう動くかを可視化。散らばったタスクと途切れた連携を、修正前に見えるようにします。",
+        "visualLabels": ["カルテ確認", "引き継ぎ", "オーダー", "回診", "入院", "退院", "検査結果", "ケアプラン"]
+      },
+      {
+        "step": "02 — 整理",
+        "title": "ワークフローを構造化されたレーンへ",
+        "description": "Neuroエコシステム上で反復作業を明確で追跡可能なレーンに整理。受付・記録・運用ごとに、次に何をするかが分かります。",
+        "visualLabels": ["SOAPノート", "音声入力", "予約", "セキュアメッセージ", "文書ルーティング", "EHRエクスポート", "回診", "受付"]
+      },
+      {
+        "step": "03 — 支援",
+        "title": "臨床家とスタッフを支えるAI",
+        "description": "AIがノート起草、文書ルーティング、適切なタイミングでのタスク提示を支援。人が主導権を持ち、追いかける時間を減らしてケアに集中。",
+        "visualLabels": ["AI要約", "音声起草", "スマート検索", "ICD-10マッピング", "リアルタイム監視", "重要アラート", "テンプレート", "安全な記録"]
+      }
+    ]
+  },
+  "compare": {
+    "label": "比較",
+    "title": "NeuroLabsを選ぶ理由",
+    "subtitle": "遅く手作業の病院ワークフローに頼るのはやめましょう。Neuroエコシステムが重い作業を自動化し、チームは患者ケアに集中できます。",
+    "otherTitle": "他のシステム",
+    "neuroTitle": "NeuroLabs",
+    "otherItems": [
+      "手動のタスク委任",
+      "断片化されたツールとデータ",
+      "人的ミスと引き継ぎの遅延",
+      "人員増による高コストなスケール"
+    ],
+    "neuroItems": [
+      "エンドツーエンドのワークフロー自動化",
+      "スタック全体の統一ビュー",
+      "信頼できる常時稼働のAI支援",
+      "人員を増やさずにスケール"
+    ]
+  },
+  "testimonials": {
+    "title": "医療のリーダーとともに",
+    "subtitle": "臨床・運用チームがNeuroLabsでどう変わるかをご覧ください",
+    "prevLabel": "前のお客様の声",
+    "nextLabel": "次のお客様の声",
+    "items": [
+      {
+        "quote": "引き継ぎを遅らせていたワークフローを自動化しました。チームは追いかけに費やす時間が減り、患者と過ごす時間が増えました。",
+        "name": "Marcus Webb",
+        "role": "病院管理者、Northwell Regional",
+        "statValue": "3.2×",
+        "statLabel": "引き継ぎの高速化",
+        "imageAlt": "Marcus Webbのポートレート",
+        "imageSrc": "/testimonials/healthcare-leader.png"
+      },
+      {
+        "quote": "NeuroLabsのおかげで、患者により良く対応し、部門間でケアを調整する方法がはっきり見えるようになりました。",
+        "name": "Lauren Meyers",
+        "role": "最高執行責任者、Metro Health",
+        "statValue": "97%",
+        "statLabel": "効率向上",
+        "imageAlt": "Lauren Meyersのポートレート"
+      },
+      {
+        "quote": "臨床医は数週間でNeuroDocsを導入しました。次の診察前に記録が揃い、文書の質が提供するケアにようやく追いつきました。",
+        "name": "Priya Nair医師",
+        "role": "医療ディレクター、Summit Care Group",
+        "statValue": "48%",
+        "statLabel": "管理時間の削減",
+        "imageAlt": "Priya Nair医師のポートレート"
+      }
+    ]
+  },
+  "footer": {
+    "ctaLabel": "デモを予約",
+    "ctaTitle": "人を増やすのではなく、賢くスケールする。",
+    "ctaDescription": "NeuroLabsは病院の複雑なワークフローを自動化し、コストを削減し、人員を増やさずにケアを拡大します。",
+    "primaryCta": "お問い合わせ",
+    "secondaryCta": "会社概要",
+    "primaryCtaPath": "#contact",
+    "secondaryCtaPath": "#why-choose",
+    "pagesLabel": "ページ",
+    "legalLabel": "法的情報",
+    "pages": [
+      { "label": "ホーム", "path": "" },
+      { "label": "ユースケース", "path": "#tools" },
+      { "label": "概要", "path": "#why-choose" },
+      { "label": "採用", "path": "#careers" },
+      { "label": "お問い合わせ", "path": "#contact" }
+    ],
+    "legal": [
+      { "label": "プライバシーポリシー", "path": "#privacy" },
+      { "label": "利用規約", "path": "#terms" }
+    ],
+    "copyright": "Neuro Labs Pvt. Ltd. {year}. All Rights Reserved",
+    "social": {
+      "facebook": "https://www.facebook.com",
+      "x": "https://x.com",
+      "linkedin": "https://www.linkedin.com"
+    },
+    "socialLabels": {
+      "facebook": "Facebook",
+      "x": "X",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "partners": [
+    "MIT",
+    "Stanford",
+    "NIH",
+    "Allen Institute",
+    "Max Planck",
+    "CERN",
+    "UCLA",
+    "Oxford",
+    "ETH Zürich",
+    "Cambridge",
+    "Janelia",
+    "Salk"
+  ]
+}

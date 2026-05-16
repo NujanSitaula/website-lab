@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "description": "NeuroLabs — 神经科学前沿的研究、实验与工具。"
+  },
+  "nav": {
+    "products": "产品",
+    "discover": "探索",
+    "bookDemo": "预约演示"
+  },
+  "productsMenu": {
+    "platform": {
+      "label": "产品",
+      "items": [
+        {
+          "name": "NeuroDocs",
+          "description": "临床笔记软件",
+          "href": "https://neurodocs.io",
+          "badge": "Live",
+          "features": [
+            "结构化临床笔记",
+            "语音转文字",
+            "SOAP 模板",
+            "快速完成病历",
+            "安全患者记录",
+            "EHR 导出"
+          ]
+        },
+        {
+          "name": "NeuroHIMS",
+          "description": "医院信息系统",
+          "features": [
+            "集成优先架构",
+            "统一患者工作流",
+            "基于角色的访问控制",
+            "临床仪表盘",
+            "审计就绪记录",
+            "可定制模块"
+          ]
+        },
+        {
+          "name": "NeuroTalks",
+          "description": "预约与协作",
+          "features": [
+            "预约排程",
+            "团队协作",
+            "安全消息",
+            "日历同步",
+            "会话笔记",
+            "多提供者预约"
+          ]
+        },
+        {
+          "name": "NeuroFiles",
+          "description": "AI 文档管理",
+          "features": [
+            "AI 提案撰写",
+            "电子签名",
+            "文档版本管理",
+            "智能搜索与标签",
+            "模板库",
+            "合规存储"
+          ]
+        }
+      ]
+    },
+    "features": {
+      "label": "功能亮点"
+    },
+    "highlight": {
+      "title": "面向现代医疗的产品生态体系。",
+      "cta": "免费开始构建"
+    }
+  },
+  "hero": {
+    "titleBrand": "NeuroLabs",
+    "titleSuffix": "研究平台",
+    "subtitle": "探索大脑，化繁为简",
+    "cta": "预约演示",
+    "discoverCta": "探索 NeuroLabs"
+  },
+  "tools": {
+    "title": "走进生态系统",
+    "subtitle": "为高效护理流程打造的临床软件",
+    "cards": [
+      {
+        "product": "NeuroDocs",
+        "tabs": [
+          {
+            "title": "临床笔记",
+            "description": "使用 SOAP 模板、智能分区与快速记录，为繁忙临床医生而设计。"
+          },
+          {
+            "title": "语音起草",
+            "description": "高精度语音转文字，免提录入并直接进入临床文档流程。"
+          },
+          {
+            "title": "安全档案",
+            "description": "基于角色的访问、审计追踪与 EHR 就绪导出，保护患者数据。"
+          }
+        ]
+      },
+      {
+        "product": "NeuroHIMS",
+        "tabs": [
+          {
+            "title": "患者流程",
+            "description": "在现代医院信息系统中统一入院、查房、医嘱与出院。"
+          },
+          {
+            "title": "临床看板",
+            "description": "实时查看容量、结果与各科室指标。"
+          },
+          {
+            "title": "集成",
+            "description": "通过集成优先架构连接检验、影像、计费与第三方系统。"
+          }
+        ]
+      },
+      {
+        "product": "NeuroTalks",
+        "tabs": [
+          {
+            "title": "预约",
+            "description": "跨医生预约，支持日历同步、提醒与多地点排班。"
+          },
+          {
+            "title": "协作",
+            "description": "用共享时间线与就诊笔记协调护理团队。"
+          },
+          {
+            "title": "安全消息",
+            "description": "在合规工作区内与同事和患者沟通，不中断工作流。"
+          }
+        ]
+      },
+      {
+        "product": "NeuroFiles",
+        "tabs": [
+          {
+            "title": "AI 文档",
+            "description": "基于模板与语气，用 AI 起草提案、信函与临床文书。"
+          },
+          {
+            "title": "电子签名",
+            "description": "文档审批与签名，含版本管理与完整审计历史。"
+          },
+          {
+            "title": "智能搜索",
+            "description": "语义搜索、标签与筛选，即时找到库中任意文件。"
+          }
+        ]
+      }
+    ]
+  },
+  "process": {
+    "label": "流程",
+    "title": "将医院混乱转化为一条由 AI 驱动的有序流程",
+    "tabs": ["发现", "整理", "辅助"],
+    "cta": "联系我们",
+    "trust": "全球护理团队信赖",
+    "organizeIllustration": {
+      "startLabel": "流程开始",
+      "startTitle": "患者入院",
+      "steps": [
+        "从登记处采集入院信息",
+        "分配护理团队与床位",
+        "将医嘱路由至药房与检验科"
+      ],
+      "decision": "医嘱已校验？",
+      "yesLabel": "是",
+      "yesAction": "收治",
+      "noLabel": "否",
+      "noAction": "复核"
+    },
+    "assistIllustration": {
+      "chatTitle": "Neuro Assist",
+      "chatSubtitle": "临床文书",
+      "liveLabel": "在线",
+      "userMessage": "总结 12 床今天的查房要点。",
+      "composingLabel": "正在撰写回复…",
+      "draftLabel": "建议病历",
+      "draftLines": [
+        "生命体征稳定。继续当前抗生素方案。",
+        "已开具 24 小时内随访检验。"
+      ],
+      "approveLabel": "批准",
+      "editLabel": "编辑",
+      "eyebrow": "辅助",
+      "panelTitle": "临床副驾驶",
+      "strip": "同步 EHR 前由人工审核",
+      "capabilities": [
+        { "label": "病历起草", "value": "进行中" },
+        { "label": "文档流转", "value": "自动" },
+        { "label": "危急警报", "value": "3 条已提示" }
+      ]
+    },
+    "steps": [
+      {
+        "step": "01 — 发现",
+        "title": "理解医院混乱与碎片化工作流",
+        "description": "我们梳理工作如何跨科室、工具和交接流动，让分散的任务和断裂的协作在修复之前变得可见。",
+        "visualLabels": ["病历审阅", "交接", "医嘱", "查房", "入院", "出院", "检验结果", "护理计划"]
+      },
+      {
+        "step": "02 — 整理",
+        "title": "将工作流纳入结构化通道",
+        "description": "在 Neuro 生态系统中把重复性工作归入清晰、可追踪的通道——接诊、文书、运营——让每个团队都知道下一步做什么。",
+        "visualLabels": ["SOAP 笔记", "语音起草", "预约", "安全消息", "文档流转", "EHR 导出", "团队查房", "患者登记"]
+      },
+      {
+        "step": "03 — 辅助",
+        "title": "辅助医护人员的 AI",
+        "description": "AI 起草病历、流转文档、在合适时机呈现合适任务，人始终掌控——减少追赶事务的时间，把精力还给患者。",
+        "visualLabels": ["AI 摘要", "语音起草", "智能搜索", "ICD-10 映射", "实时监控", "危急警报", "模板库", "安全档案"]
+      }
+    ]
+  },
+  "compare": {
+    "label": "对比",
+    "title": "为什么选择 NeuroLabs",
+    "subtitle": "别再依赖缓慢、手工的医院工作流。让 Neuro 生态系统承担繁重事务，让团队专注于患者护理。",
+    "otherTitle": "其他系统",
+    "neuroTitle": "NeuroLabs",
+    "otherItems": [
+      "人工任务委派",
+      "工具与数据碎片化",
+      "人为错误与交接延迟",
+      "靠增员实现昂贵扩展"
+    ],
+    "neuroItems": [
+      "端到端工作流自动化",
+      "全栈统一视图",
+      "可靠、常开的 AI 辅助",
+      "无需增员即可扩展"
+    ]
+  },
+  "testimonials": {
+    "title": "由医疗领导者指引",
+    "subtitle": "了解临床与运营团队如何在 NeuroLabs 上高效协作",
+    "prevLabel": "上一条评价",
+    "nextLabel": "下一条评价",
+    "items": [
+      {
+        "quote": "我们自动化了拖慢每次交接的流程。团队少花时间追任务，更多时间陪伴患者。",
+        "name": "Marcus Webb",
+        "role": "医院管理员，Northwell Regional",
+        "statValue": "3.2×",
+        "statLabel": "交接更快",
+        "imageAlt": "Marcus Webb 肖像",
+        "imageSrc": "/testimonials/healthcare-leader.png"
+      },
+      {
+        "quote": "NeuroLabs 让我们更清楚地看到如何更好地服务患者，并在科室之间协调护理。",
+        "name": "Lauren Meyers",
+        "role": "首席运营官，Metro Health",
+        "statValue": "97%",
+        "statLabel": "效率提升",
+        "imageAlt": "Lauren Meyers 肖像"
+      },
+      {
+        "quote": "临床医生在几周内就采用了 NeuroDocs。下次就诊前病历已就绪，文档质量终于与我们的诊疗水平一致。",
+        "name": "Priya Nair 医生",
+        "role": "医疗总监，Summit Care Group",
+        "statValue": "48%",
+        "statLabel": "行政时间减少",
+        "imageAlt": "Priya Nair 医生肖像"
+      }
+    ]
+  },
+  "footer": {
+    "ctaLabel": "预约演示",
+    "ctaTitle": "不必增员，智能扩展。",
+    "ctaDescription": "NeuroLabs 帮助医院自动化复杂工作流、降低运营成本，并在不增加人手的情况下扩展医疗服务。",
+    "primaryCta": "联系我们",
+    "secondaryCta": "关于我们",
+    "primaryCtaPath": "#contact",
+    "secondaryCtaPath": "#why-choose",
+    "pagesLabel": "页面",
+    "legalLabel": "法律",
+    "pages": [
+      { "label": "首页", "path": "" },
+      { "label": "应用场景", "path": "#tools" },
+      { "label": "关于", "path": "#why-choose" },
+      { "label": "招聘", "path": "#careers" },
+      { "label": "联系", "path": "#contact" }
+    ],
+    "legal": [
+      { "label": "隐私政策", "path": "#privacy" },
+      { "label": "条款与条件", "path": "#terms" }
+    ],
+    "copyright": "Neuro Labs Pvt. Ltd. {year}. 版权所有",
+    "social": {
+      "facebook": "https://www.facebook.com",
+      "x": "https://x.com",
+      "linkedin": "https://www.linkedin.com"
+    },
+    "socialLabels": {
+      "facebook": "Facebook",
+      "x": "X",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "partners": [
+    "MIT",
+    "Stanford",
+    "NIH",
+    "Allen Institute",
+    "Max Planck",
+    "CERN",
+    "UCLA",
+    "Oxford",
+    "ETH Zürich",
+    "Cambridge",
+    "Janelia",
+    "Salk"
+  ]
+}
