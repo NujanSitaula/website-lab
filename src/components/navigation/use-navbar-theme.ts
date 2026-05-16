@@ -43,6 +43,20 @@ function getSections(): HTMLElement[] {
   ).filter((section) => isNavTheme(section.dataset.navTheme ?? null));
 }
 
+function isFooterAtNavLine(): boolean {
+  const footer = document.querySelector<HTMLElement>(
+    'footer[data-nav-theme="dark"]',
+  );
+  if (!footer) {
+    return false;
+  }
+
+  const detectionY = getDetectionLineY();
+  const rect = footer.getBoundingClientRect();
+
+  return rect.top <= detectionY && rect.bottom > detectionY;
+}
+
 function getRevealNavTheme(): NavTheme | null {
   if (hasPassedCompareSection()) {
     return "light";
@@ -62,6 +76,10 @@ function getRevealNavTheme(): NavTheme | null {
 }
 
 function getThemeAtDetectionLine(): NavTheme {
+  if (isFooterAtNavLine()) {
+    return "dark";
+  }
+
   if (hasPassedCompareSection()) {
     return "light";
   }

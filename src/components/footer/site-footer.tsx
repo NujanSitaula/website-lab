@@ -138,7 +138,7 @@ export function SiteFooter({
           <FooterLinkRow label={footer.legalLabel} links={footer.legal} locale={locale} />
         </div>
 
-        <div className="mt-10 flex flex-col items-center gap-6 border-t border-white/[0.08] pt-8 text-center">
+        <div className="mt-10 flex flex-col items-center gap-6 pt-4 text-center sm:pt-6">
           <Link
             href={`/${locale}`}
             className="inline-flex shrink-0 transition-opacity hover:opacity-90"
@@ -146,10 +146,10 @@ export function SiteFooter({
             <Image
               src={DARK_LOGO}
               alt="Neuro Labs"
-              width={148}
-              height={32}
+              width={185}
+              height={40}
               unoptimized
-              className="h-8 w-auto brightness-0 invert"
+              className="h-10 w-auto brightness-0 invert sm:h-11"
             />
           </Link>
           <p className="max-w-xl text-sm text-white/45">
