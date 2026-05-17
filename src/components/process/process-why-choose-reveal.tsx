@@ -11,13 +11,13 @@ import { useEffect, useRef } from "react";
 import { ProcessSectionContent } from "./process-section-content";
 
 /** Small pause after the process section pins before the next layer starts revealing */
-const PIN_INTRO_VH = 0.14;
+const PIN_INTRO_VH = 0.1;
 
-/** Fraction of viewport scroll used to complete the bottom-to-top reveal */
-const REVEAL_SCROLL_VH = 0.95;
+/** Fraction of viewport scroll used to move the pinned front layer upward */
+const REVEAL_SCROLL_VH = 0.72;
 
 /** Extra viewport length to hold Why Choose pinned at top after the reveal */
-const HOLD_SCROLL_VH = 0.55;
+const HOLD_SCROLL_VH = 0.12;
 
 export const REVEAL_NAV_COMPLETE = 0.98;
 
@@ -50,15 +50,13 @@ export function ProcessWhyChooseReveal({
   const driverRef = useRef<HTMLDivElement>(null);
   const processLayerRef = useRef<HTMLDivElement>(null);
   const compareLayerRef = useRef<HTMLDivElement>(null);
-  const seamRef = useRef<HTMLDivElement>(null);
   const trackRef = useCompareScrollTrackRef();
 
   useEffect(() => {
     const driver = driverRef.current;
     const processLayer = processLayerRef.current;
     const compareLayer = compareLayerRef.current;
-    const seam = seamRef.current;
-    if (!driver || !processLayer || !compareLayer || !seam) return;
+    if (!driver || !processLayer || !compareLayer) return;
 
     let frame = 0;
 
@@ -78,26 +76,9 @@ export function ProcessWhyChooseReveal({
           : 0
         : easeOutCubic(raw);
 
-      const clipTop = (1 - progress) * 100;
-      const processClipBottom = progress * 100;
-
-      processLayer.style.clipPath =
-        processClipBottom >= 99.5
-          ? "inset(0 0 100% 0)"
-          : `inset(0 0 ${processClipBottom.toFixed(2)}% 0)`;
-      processLayer.style.transform = `translateY(${-progress * 10}px)`;
-      processLayer.style.filter = `brightness(${1 - progress * 0.06})`;
-
-      compareLayer.style.clipPath =
-        clipTop <= 0.5 ? "none" : `inset(${clipTop.toFixed(2)}% 0 0 0)`;
-
-      const depth = 0.982 + progress * 0.018;
-      compareLayer.style.transform = `scale(${depth})`;
-      compareLayer.style.filter = `brightness(${0.9 + progress * 0.1})`;
-
-      seam.style.top = `${clipTop}%`;
-      seam.style.opacity =
-        progress > 0.03 && progress < 0.97 ? String(0.14 + progress * 0.08) : "0";
+      processLayer.style.transform = `translate3d(0, ${(-progress * 100).toFixed(
+        3,
+      )}%, 0)`;
 
       document.documentElement.style.setProperty(
         "--process-reveal-progress",
@@ -144,8 +125,7 @@ export function ProcessWhyChooseReveal({
           ref={bindCompareRef}
           data-compare-scroll-track
           data-nav-theme="dark"
-          className="absolute inset-0 z-0 flex flex-col overflow-hidden bg-[#030712] text-white will-change-[clip-path,transform,filter]"
-          style={{ clipPath: "inset(100% 0 0 0)" }}
+          className="absolute inset-0 z-0 flex flex-col overflow-hidden bg-[#030712] text-white"
         >
           <HeroBackground tone="dark" />
           <CinematicGridOverlay className="z-[1]" />
@@ -157,16 +137,10 @@ export function ProcessWhyChooseReveal({
         <div
           ref={processLayerRef}
           data-nav-theme="light"
-          className="absolute inset-0 z-10 bg-white text-zinc-950 shadow-[0_28px_90px_rgba(3,7,18,0.16)] will-change-[clip-path,transform,filter]"
+          className="absolute inset-0 z-10 bg-white text-zinc-950 shadow-[0_28px_90px_rgba(3,7,18,0.16)] will-change-transform"
         >
           <ProcessSectionContent process={process} pinned className="h-full" />
         </div>
-
-        <div
-          ref={seamRef}
-          aria-hidden
-          className="pointer-events-none absolute inset-x-0 z-20 h-px -translate-y-px bg-gradient-to-r from-transparent via-white/35 to-transparent opacity-0"
-        />
       </div>
     </section>
   );
